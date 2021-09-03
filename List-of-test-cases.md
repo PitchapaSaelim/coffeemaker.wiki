@@ -1,4 +1,5 @@
-| ID | Test case | Description | Expected Result |
+# Test Cases for CoffeeMaker Class
+| Test Case ID | Test case | Description | Expected Result |
 |-------|-------|-------|-------|
 |1|  testRecipeCanAdded |  Test that the valid recipes can be added. | Recipes have been added. |
 |2| testOnlyThreeRecipesCanAdded | Test that only three recipes can be added. | Cannot add more than three recipes. |
@@ -16,3 +17,28 @@
 |14| testInventoryCanChecked | Test that the amount of the ingredients can be added. | Get the updated details of the inventory. |
 |15| testBeverageCanPurchased | Test that the ingredients were reduced to make coffee and money was deducted from the price. | The number of ingredients is reduced properly and receive the correct change.|
 |16| testInventoryUpdatedWhenPurchased | Test that the ingredients were reduced and updated inventory when making coffee. | Get the updated details of the inventory. |
+
+# Test Cases for Inventory Class
+| Test Case ID | Test case | Description | Expected Result |
+|-------|-------|-------|-------|
+|20| testSetChocolateWithPositiveInteger | Test that the positive integer can be set to the amount of chocolate. | The amount of chocolate has been set. |
+|21| testSetChocolateWithNegativeInteger | Test that the negative integer cannot be set to the amount of chocolate. | Get the default amount of chocolate. |
+|22| testCanAddChocolateWithPositiveInteger | Test that the positive integer can be added to the amount of chocolate. | The amount of chocolate has been added. |
+|23| testAddChocolateMustBeInteger | Test that the only positive integer can be added to the amount of chocolate. | String amount cannot be set. |
+|24| testCannotAddChocolateWithNegativeInteger | Test that the negative integer cannot be added to the amount of chocolate. | Cannot add the amount of chocolate. |
+|25| testSetSugarWithPositiveInteger | Test that the positive integer can be set to the amount of sugar. | The amount of sugar has been set. |
+|26| testSetSugarWithNegativeInteger | Test that the negative integer cannot be set to the amount of sugar. | Get the default amount of sugar. |
+|27| testCanAddSugarWithPositiveInteger | Test that the positive integer can be added to the amount of sugar. | The amount of sugar has been added. |
+|28| testAddSugarMustBeInteger | Test that the only positive integer can be added to the amount of sugar. | String amount cannot be set. |
+|29| testCannotAddSugarWithNegativeInteger | Test that the negative integer cannot be added to the amount of sugar. | Cannot add the amount of sugar. |
+|30| testSetCoffeeWithPositiveInteger | Test that the positive integer can be set to the amount of coffee. | The amount of coffee has been set. |
+|31| testSetCoffeeWithNegativeInteger | Test that the negative integer cannot be set to the amount of coffee. | Get the default amount of coffee. |
+|32| testCanAddCoffeeWithPositiveInteger | Test that the positive integer can be added to the amount of coffee. | The amount of coffee has been added. |
+|33| testAddCoffeeMustBeInteger | Test that the only positive integer can be added to the amount of coffee. | String amount cannot be set. |
+|34| testCannotAddCoffeeWithNegativeInteger | Test that the negative integer cannot be added to the amount of coffee. | Cannot add the amount of coffee. |
+|35| testSetMilkWithPositiveInteger | Test that the positive integer can be set to the amount of milk. | The amount of milk has been set. |
+|36| testSetMilkeWithNegativeInteger | Test that the negative integer cannot be set to the amount of milk. | Get the default amount of milk. |
+|37| testCanAddMilkWithPositiveInteger | Test that the positive integer can be added to the amount of milk. | The amount of milk has been added. |
+|38| testAddChocolateMustBeInteger | Test that the only positive integer can be added to the amount of milk. | String amount cannot be set. |
+|39| testCannotAddMilkWithNegativeInteger | Test that the negative integer cannot be added to the amount of milk. | Cannot add the amount of milk. |
+
