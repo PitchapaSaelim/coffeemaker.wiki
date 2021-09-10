@@ -41,4 +41,7 @@
 |37| testCanAddMilkWithPositiveInteger | Test that the positive integer can be added to the amount of milk. | The amount of milk has been added. |
 |38| testAddChocolateMustBeInteger | Test that the only positive integer can be added to the amount of milk. | String amount cannot be set. |
 |39| testCannotAddMilkWithNegativeInteger | Test that the negative integer cannot be added to the amount of milk. | Cannot add the amount of milk. |
-
+|40| testCoffeeIsNotEnough | Test that the amount of the coffee is not enough to make a coffee. | Cannot make a coffee. |
+|41| testSugarIsNotEnough | Test that the amount of sugar is not enough to make a coffee. | Cannot make a coffee. |
+|42| testChocolateIsNotEnough | Test that the amount of the chocolate is not enough to make a coffee. | Cannot make a coffee. |
+|43| testMilkIsNotEnough | Test that the amount of milk is not enough to make a coffee. | Cannot make a coffee. |
